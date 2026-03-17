@@ -8,7 +8,7 @@ idna==3.10
 jq==1.8.0
 kubernetes==31.0.0
 oauthlib==3.2.2
-pyasn1==0.6.1
+pyasn1==0.6.3
 pyasn1_modules==0.4.1
 python-dateutil==2.9.0.post0
 pytz==2024.2
