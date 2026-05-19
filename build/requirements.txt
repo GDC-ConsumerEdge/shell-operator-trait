@@ -4,7 +4,7 @@ charset-normalizer==3.4.0
 DateTime==5.5
 durationpy==0.9
 google-auth==2.36.0
-idna==3.10
+idna==3.15
 jq==1.8.0
 kubernetes==31.0.0
 oauthlib==3.2.2
